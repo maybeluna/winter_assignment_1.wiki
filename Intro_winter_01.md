@@ -7,23 +7,23 @@ Window 사용자는 '명령 프롬프터' Mac, Linux 사용자는 '터미널'을
 
 **명령프롬프터 간단 사용방법 - Window 사용자 기준**
 - 현재 디렉토리에 있는 모든 파일을 알 수 있는 명령어  
->>>dir
+>dir
 - 디렉토리 이동  
->>>cd  
->>>cd ..
+>cd  
+>cd ..
 - 새로운 디렉토리 생성  
->>>mkdir
+>mkdir
   
 ### 1. Jupyter Notebook을 설치하고 실행하기   
 1. Jupyter notebook을 사용하기 위해서 python이 필수로 설치되어야 한다.  
 *환경변수 때문에 파이썬 설치가 확인이 안되는 경우가 있는데, 이는 컴퓨터 사양마다 해결방법이 다르기 때문에 검색을 통해 각자 컴퓨터 사양에 맞는 해결방법을 찾는 수밖에 없다.*  
 2. 명령프롬프트에서 pip(파이썬에서 모듈 관리해주는 것)를 사용하여 Jupyter Notebook 설치하기  
 - 현재 깔려있는 library 확인  
->>>pip list  
+>pip list  
 - jupyter notebook 설치하기  
->>>pip install jupyter  
+>pip install jupyter  
 - jupyter notebook 가동하기  
->>>jupyter notebook
+>jupyter notebook
 3. jupyter notebook 실행하기  
 오른쪽에 있는 New 버튼을 클릭 후 파이썬3 선택하기  
 
