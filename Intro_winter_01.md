@@ -25,7 +25,7 @@ Window 사용자는 '명령 프롬프터' Mac, Linux 사용자는 '터미널'을
 - jupyter notebook 가동하기  
 >jupyter notebook
 3. jupyter notebook 실행하기  
-오른쪽에 있는 New 버튼을 클릭 후 파이썬3 선택하기  
+>오른쪽에 있는 New 버튼을 클릭 후 파이썬3 선택하기  
 
 ### 2. Jupyter Notebook 이용하기  
 - 두 가지 모드  
